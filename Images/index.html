@@ -1,73 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task 1 Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
 </head>
+
 <body>
-    <!-- Header Section -->
-    <header>
-        <h1>Deeksha Pandey</h1>
-        <p>Computer Science Student | Web Development Enthusiast | Problem Solver</p>
-    </header>
+  <!-- Header -->
+  <header>
+    <div class="logo">🍊 Deeksha Pandey</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <!-- About Section -->
-    <section id="about">
-        <h2>About Me</h2>
-        <img src="myimage.jpg" alt="Your Photo">
-        <p>I’m a Computer Science student passionate about creating clean, functional, and user-friendly digital experiences.  
-With a strong foundation in HTML, CSS, and programming fundamentals, I enjoy building projects that blend technical precision with thoughtful design.  
-I am continuously learning and exploring new technologies to enhance my skills and contribute to impactful solutions.</p>
-    </section>
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="intro">
+      <h1>Hi, I'm <span class="highlight">Deeksha</span></h1>
+      <p>Creative Web Developer & Designer | Passionate about building stunning web experiences.</p>
+      <br>
+      <p>Scroll through to take a look at my projects!</p>
+      <br>
+      <a href="#about" class="btn">Know More</a>
+    </div>
+    <img src="myimage.jpg" alt="Plumie Photo" class="hero-img" />
+  </section>
 
-    <!-- Skills Section -->
-    <section id="skills">
-        <h2>Skills</h2>
-        <ul>
-            <li>HTML & CSS</li>
-            <li>JavaScript</li>
-            <li>Data Structures</li>
-            <li>Canva Design</li>
-        </ul>
-    </section>
+  <!-- About -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      I am a front-end developer with experience in HTML, CSS, and JavaScript. I specialize in creating modern,
+      responsive websites with a focus on clean design and smooth interactivity.
+    </p>
+    <br>
+    <a href="https://drive.google.com/file/d/1r306gDQW-roraRJdHr2QZ2NvGhTjohUE/view?usp=sharing" class="btn" target="_blank">View Resume</a>
 
-    <!-- Projects Section -->
-    <section id="projects">
-        <h2>Projects</h2>
-        <p>
-Here’s a selection of my academic and personal projects that demonstrate my skills in web development, programming, and problem-solving.  
-Each project reflects my approach to writing clean code, designing intuitive interfaces, and delivering practical solutions.
-</p>
-        <div class="project">
-            <img src="portfolio.jpg" alt="Project 1">
-            <h3>Portfolio Website</h3>
-            <p>A personal portfolio website built using HTML and CSS, showcasing my work and skills.</p>
-        </div>
-        <div class="project">
-            <img src="storybook.jpg" alt="Project 2">
-            <h3>Storybook Landing Page</h3>
-            <p>A vibrant and magical landing page for a children’s storybook site, designed to attract and engage young readers.</p>
-        </div>
-    </section>
 
-    <!-- Resume Section -->
-    <section id="resume">
-        <h2>Resume</h2>
-        <a href="resume.pdf" download>Download My Resume (PDF)</a>
-    </section>
+  </section>
 
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>Email: deksshapande@gmail.com</p>
-        <p>Phone: +91-9315816601</p>
-    </section>
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+      <div class="skill">
+        <h3>HTML & CSS</h3>
+        <p>Building responsive layouts using Flexbox and CSS Grid.</p>
+      </div>
+      <div class="skill">
+        <h3>JavaScript</h3>
+        <p>Adding interactivity and logic for dynamic web applications.</p>
+      </div>
+      <div class="skill">
+        <h3>UI/UX Design</h3>
+        <p>Creating intuitive and visually appealing user interfaces.</p>
+      </div>
+    </div>
+  </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2025 Deeksha Pandey. All rights reserved.</p>
-    </footer>
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project">
+        <img src="portfolio.jpg" alt="Project 1" />
+        <h3>Portfolio Website</h3>
+        <p>A personal portfolio site to show projects.</p>
+      </div>
+      <div class="project">
+        <img src="storybook.jpg" alt="Project 2" />
+        <h3>Weather App</h3>
+        <p>Let's you browse different myths and tales!</p>
+      </div>
+      <div class="project">
+        <img src="todo.jpg" alt="Project 3" />
+        <h3>To-Do App</h3>
+        <p>An app to keep a track of your daily tasks.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <marquee>✨ Thanks for visiting my portfolio! ✨</marquee>
+    <p>&copy; 2025 Deeksha Pandey | All Rights Reserved</p>
+  </footer>
 </body>
 </html>
